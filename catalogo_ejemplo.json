@@ -210,6 +210,109 @@
           "explicacion": "El texto dice que Open Library tiene información sobre el libro."
         }
       ]
+    },
+    {
+      "id": "mv_a1_usgs_us6000ue8s",
+      "nivel": "A1",
+      "categoria": "Geografía",
+      "titulo": "Earthquake Report: 2026-11-29",
+      "subtitulo": "Un registro real del USGS",
+      "fuente": "U.S. Geological Survey · Earthquake Hazards Program",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s",
+      "tipo": "Lectura A1 basada en un evento USGS revisado. Solo para practicar inglés; NO es un aviso sísmico ni información de seguridad.",
+      "lectura": [
+        "The USGS collects information about earthquakes.",
+        "An earthquake is a movement in the ground.",
+        "This report is about one earthquake.",
+        "The date in the report is 29 November 2026 (UTC).",
+        "The location is listed as \"182 km N of Hicks Bay, New Zealand\".",
+        "The magnitude in the report is 5.1.",
+        "Magnitude is a number used to describe the size of an earthquake.",
+        "The reported depth is about 10.0 kilometers.",
+        "The date, place and number come from a USGS record."
+      ],
+      "vocabulario": [
+        {
+          "en": "earthquake",
+          "es": "terremoto"
+        },
+        {
+          "en": "report",
+          "es": "informe"
+        },
+        {
+          "en": "location",
+          "es": "ubicación"
+        },
+        {
+          "en": "date",
+          "es": "fecha"
+        },
+        {
+          "en": "magnitude",
+          "es": "magnitud"
+        },
+        {
+          "en": "ground",
+          "es": "suelo"
+        },
+        {
+          "en": "depth",
+          "es": "profundidad"
+        }
+      ],
+      "preguntas": [
+        {
+          "texto": "What is this report about?",
+          "opciones": [
+            "A book",
+            "An earthquake",
+            "A painting"
+          ],
+          "correcta": 1,
+          "explicacion": "El USGS informa sobre un terremoto registrado."
+        },
+        {
+          "texto": "Which number is the magnitude?",
+          "opciones": [
+            "100",
+            "5.1",
+            "0"
+          ],
+          "correcta": 1,
+          "explicacion": "La magnitud indicada en el registro es 5.1."
+        },
+        {
+          "texto": "What does 'location' tell us?",
+          "opciones": [
+            "The place of the event",
+            "The name of an artist",
+            "The price of a book"
+          ],
+          "correcta": 0,
+          "explicacion": "Location se refiere al lugar, tal como aparece en el informe."
+        },
+        {
+          "texto": "Which sentence is correct in the simple present?",
+          "opciones": [
+            "The USGS report an earthquake.",
+            "The USGS are report an earthquake.",
+            "The USGS reports an earthquake."
+          ],
+          "correcta": 2,
+          "explicacion": "En esta oración, USGS funciona como sujeto singular y reports lleva -s."
+        },
+        {
+          "texto": "Why does this text give a date?",
+          "opciones": [
+            "To show when the earthquake happened",
+            "To show how to paint a picture",
+            "To show a person's birthday"
+          ],
+          "correcta": 0,
+          "explicacion": "La fecha 29 November 2026 indica cuándo ocurrió el evento registrado."
+        }
+      ]
     }
   ]
 }
