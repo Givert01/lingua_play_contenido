@@ -29,7 +29,7 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_*.py' -v
 
       - name: Buscar fuentes y preparar propuesta
-        run: python scripts/proponer_5_8.py
+        run: python scripts/proponer_5_9.py
 
       - name: Validar catálogo de Mundo Vivo
         run: python scripts/validar.py catalogo_ejemplo.json
@@ -44,11 +44,12 @@ jobs:
           add-paths: |
             catalogo_ejemplo.json
             borradores/*.json
-          title: 'Mundo Vivo: nueva propuesta A1 (fuentes variadas)'
+          title: 'Mundo Vivo: nueva lectura A1 con comprensión y gramática contextual'
           body: |
             ## Antes de publicar (revisión humana obligatoria)
             - [ ] Comprobar el registro de la fuente (fecha, nombre, datos y enlace).
             - [ ] Verificar que el inglés sea natural y apropiado para A1.
+            - [ ] Revisar las 5 preguntas y la explicación gramatical en contexto.
             - [ ] Confirmar que cada pregunta tenga una respuesta correcta inequívoca.
             - [ ] Revisar las licencias y evitar reproducir textos ajenos.
             - [ ] Confirmar que no haya contenido duplicado ni datos sensibles.
