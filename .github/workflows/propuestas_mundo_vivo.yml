@@ -18,37 +18,41 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Obtener contenido
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Preparar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
-      - name: Buscar fuentes y preparar propuesta
-        run: python scripts/proponer.py
+      - name: Probar adaptadores y selección editorial
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
 
-      - name: Validar catalogo de Mundo Vivo
+      - name: Buscar fuentes y preparar propuesta
+        run: python scripts/proponer_5_8.py
+
+      - name: Validar catálogo de Mundo Vivo
         run: python scripts/validar.py catalogo_ejemplo.json
 
-      - name: Crear propuesta para revision
-        uses: peter-evans/create-pull-request@v7
+      - name: Crear propuesta para revisión
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: 'Mundo Vivo: propuesta semanal pendiente de revision'
+          commit-message: 'Mundo Vivo: propuesta semanal pendiente de revisión'
           branch: editorial/mundo-vivo-semanal
           delete-branch: true
           add-paths: |
             catalogo_ejemplo.json
             borradores/*.json
-          title: 'Mundo Vivo: nueva propuesta de contenido A1'
+          title: 'Mundo Vivo: nueva propuesta A1 (fuentes variadas)'
           body: |
-            ## Revision obligatoria antes de publicar
-            - [ ] Datos comprobados en la fuente original.
-            - [ ] Texto y vocabulario adecuados para A1.
-            - [ ] Respuestas correctas y explicaciones verificadas.
-            - [ ] Permisos y atribuciones revisados.
-            - [ ] Sin repetidos.
+            ## Antes de publicar (revisión humana obligatoria)
+            - [ ] Comprobar el registro de la fuente (fecha, nombre, datos y enlace).
+            - [ ] Verificar que el inglés sea natural y apropiado para A1.
+            - [ ] Confirmar que cada pregunta tenga una respuesta correcta inequívoca.
+            - [ ] Revisar las licencias y evitar reproducir textos ajenos.
+            - [ ] Confirmar que no haya contenido duplicado ni datos sensibles.
+            - [ ] En informes USGS: recordar que NO son alertas de emergencia.
 
-            Fusionar esta propuesta en main publicara el JSON que descarga Lingua Play.
-            Los titulares de NASA guardados como ideas NO son lecciones listas.
+            La nueva lección se descarga en Lingua Play solamente después del merge.
+            Los titulares NASA son propuestas de investigación, no lecturas publicables.
