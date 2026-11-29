@@ -1,0 +1,30 @@
+name: Verificar contenido y código editorial
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'catalogo_ejemplo.json'
+      - '.github/workflows/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener contenido
+        uses: actions/checkout@v5
+      - name: Preparar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Probar fuentes, lecturas y preguntas
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Validar catálogo publicado
+        run: python scripts/validar.py catalogo_ejemplo.json
+      - name: Comprobar sintaxis
+        run: python -m compileall -q scripts tests
