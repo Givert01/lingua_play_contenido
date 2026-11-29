@@ -149,10 +149,10 @@
       "subtitulo": "Conoce un libro real a través de su ficha",
       "fuente": "Open Library · Datos bibliográficos",
       "url": "https://openlibrary.org/works/OL742483W",
-      "tipo": "Adaptación A1 de metadatos: título, autor y primera publicación. Revisión pendiente.",
+      "tipo": "Adaptación A1 de metadatos: título, autores y primera publicación. Revisión editorial pendiente.",
       "lectura": [
         "The book is called \"Shapes in the Sky\".",
-        "The author is Josepha Sherman.",
+        "The authors are Josepha Sherman and Omarr Wesley.",
         "The book was first published in 2003.",
         "Open Library has information about this book."
       ],
@@ -180,14 +180,14 @@
       ],
       "preguntas": [
         {
-          "texto": "Who is the author?",
+          "texto": "Who is one of the authors?",
           "opciones": [
             "A teacher",
             "Josepha Sherman",
             "A driver"
           ],
           "correcta": 1,
-          "explicacion": "La ficha de Open Library indica que el autor es Josepha Sherman."
+          "explicacion": "Open Library registra a Josepha Sherman y Omarr Wesley como autores."
         },
         {
           "texto": "When was this book first published?",
