@@ -1,0 +1,54 @@
+name: Mundo Vivo - propuestas semanales
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 15 * * 1'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: mundo-vivo-propuestas
+  cancel-in-progress: false
+
+jobs:
+  generar-borrador:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener contenido
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Buscar fuentes y preparar propuesta
+        run: python scripts/proponer.py
+
+      - name: Validar catalogo de Mundo Vivo
+        run: python scripts/validar.py catalogo_ejemplo.json
+
+      - name: Crear propuesta para revision
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: 'Mundo Vivo: propuesta semanal pendiente de revision'
+          branch: editorial/mundo-vivo-semanal
+          delete-branch: true
+          add-paths: |
+            catalogo_ejemplo.json
+            borradores/*.json
+          title: 'Mundo Vivo: nueva propuesta de contenido A1'
+          body: |
+            ## Revision obligatoria antes de publicar
+            - [ ] Datos comprobados en la fuente original.
+            - [ ] Texto y vocabulario adecuados para A1.
+            - [ ] Respuestas correctas y explicaciones verificadas.
+            - [ ] Permisos y atribuciones revisados.
+            - [ ] Sin repetidos.
+
+            Fusionar esta propuesta en main publicara el JSON que descarga Lingua Play.
+            Los titulares de NASA guardados como ideas NO son lecciones listas.
