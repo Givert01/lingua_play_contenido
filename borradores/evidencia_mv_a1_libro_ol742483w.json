@@ -1,0 +1,24 @@
+{
+  "fuente": "Open Library",
+  "tema": "nature",
+  "datos": {
+    "key": "/works/OL742483W",
+    "title": "Shapes in the Sky",
+    "author_name": [
+      "Josepha Sherman",
+      "Omarr Wesley"
+    ],
+    "first_publish_year": 2003
+  },
+  "url_consulta": "https://openlibrary.org/search.json?q=subject%3Anature&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year&limit=30",
+  "id": "mv_a1_libro_ol742483w",
+  "categoria": "Libros",
+  "estado": "REVISION HUMANA OBLIGATORIA; NO ES PUBLICACIÓN",
+  "lista_verificacion": [
+    "Fuente original",
+    "Datos exactos",
+    "A1 natural",
+    "Preguntas con una respuesta inequívoca",
+    "Permisos"
+  ]
+}
