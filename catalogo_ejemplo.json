@@ -140,6 +140,76 @@
           "explicacion": "El título registrado es Irises."
         }
       ]
+    },
+    {
+      "id": "mv_a1_libro_ol742483w",
+      "nivel": "A1",
+      "categoria": "Libros",
+      "titulo": "A Book: Shapes in the Sky",
+      "subtitulo": "Conoce un libro real a través de su ficha",
+      "fuente": "Open Library · Datos bibliográficos",
+      "url": "https://openlibrary.org/works/OL742483W",
+      "tipo": "Adaptación A1 de metadatos: título, autor y primera publicación. Revisión pendiente.",
+      "lectura": [
+        "The book is called \"Shapes in the Sky\".",
+        "The author is Josepha Sherman.",
+        "The book was first published in 2003.",
+        "Open Library has information about this book."
+      ],
+      "vocabulario": [
+        {
+          "en": "book",
+          "es": "libro"
+        },
+        {
+          "en": "author",
+          "es": "autor"
+        },
+        {
+          "en": "title",
+          "es": "título"
+        },
+        {
+          "en": "published",
+          "es": "publicado"
+        },
+        {
+          "en": "library",
+          "es": "biblioteca"
+        }
+      ],
+      "preguntas": [
+        {
+          "texto": "Who is the author?",
+          "opciones": [
+            "A teacher",
+            "Josepha Sherman",
+            "A driver"
+          ],
+          "correcta": 1,
+          "explicacion": "La ficha de Open Library indica que el autor es Josepha Sherman."
+        },
+        {
+          "texto": "When was this book first published?",
+          "opciones": [
+            "2003",
+            "Today",
+            "Yesterday"
+          ],
+          "correcta": 0,
+          "explicacion": "La fecha de primera publicación registrada es 2003."
+        },
+        {
+          "texto": "Where can you find information about the book?",
+          "opciones": [
+            "At the airport",
+            "On a bus",
+            "In Open Library"
+          ],
+          "correcta": 2,
+          "explicacion": "El texto dice que Open Library tiene información sobre el libro."
+        }
+      ]
     }
   ]
 }
