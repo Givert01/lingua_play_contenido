@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "descripcion": "CATALOGO DE DEMOSTRACION. No representa una noticia actual ni una publicacion automatica.",
+  "publicaciones": [
+    {
+      "id": "mv_a1_sol_demo_001",
+      "nivel": "A1",
+      "categoria": "Espacio",
+      "titulo": "The Sun: Our Star",
+      "subtitulo": "Ejemplo de nueva lectura A1 recibida desde internet",
+      "fuente": "NASA Science",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "tipo": "Adaptacion editorial original de datos de NASA. Demostracion.",
+      "lectura": [
+        "The Sun is a star. It is at the center of our solar system.",
+        "Earth goes around the Sun. The Sun gives us light and heat.",
+        "The Sun is very big. It is much bigger than Earth."
+      ],
+      "vocabulario": [
+        {"en": "star", "es": "estrella"},
+        {"en": "Sun", "es": "Sol"},
+        {"en": "heat", "es": "calor"},
+        {"en": "light", "es": "luz"},
+        {"en": "center", "es": "centro"}
+      ],
+      "preguntas": [
+        {
+          "texto": "What is the Sun?",
+          "opciones": ["A planet", "A star", "A moon"],
+          "correcta": 1,
+          "explicacion": "La NASA indica que el Sol es una estrella."
+        },
+        {
+          "texto": "What goes around the Sun?",
+          "opciones": ["Earth", "Only clouds", "Trees"],
+          "correcta": 0,
+          "explicacion": "Earth goes around the Sun: la Tierra se mueve alrededor del Sol."
+        },
+        {
+          "texto": "The Sun gives us ___ .",
+          "opciones": ["snow and sand", "food and books", "light and heat"],
+          "correcta": 2,
+          "explicacion": "Light and heat significan luz y calor."
+        }
+      ]
+    }
+  ]
+}
