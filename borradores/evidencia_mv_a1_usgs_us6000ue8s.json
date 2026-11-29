@@ -1,0 +1,25 @@
+{
+  "fuente": "USGS",
+  "id": "mv_a1_usgs_us6000ue8s",
+  "magnitud": 5.1,
+  "lugar": "182 km N of Hicks Bay, New Zealand",
+  "fecha_ms": 1795919279301,
+  "url_consulta": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson",
+  "version_editorial": "5.9",
+  "revision_pedagogica": [
+    "Revisar que no se invente información ausente en la ficha.",
+    "Comprobar todas las frases A1 y la traducción de vocabulario.",
+    "Verificar las 5 preguntas y que las alternativas sean inequívocas.",
+    "Comprobar que la explicación gramatical corresponde al ejemplo.",
+    "Confirmar licencia, fuente y fecha antes de aprobar."
+  ],
+  "categoria": "Geografía",
+  "estado": "REVISION HUMANA OBLIGATORIA; NO ES PUBLICACIÓN",
+  "lista_verificacion": [
+    "Fuente original",
+    "Datos exactos",
+    "A1 natural",
+    "Preguntas con una respuesta inequívoca",
+    "Permisos"
+  ]
+}
