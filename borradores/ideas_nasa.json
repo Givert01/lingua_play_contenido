@@ -1,6 +1,31 @@
 {
   "ideas": [
     {
+      "titulo": "Hubble Studies Galaxy Similar to Milky Way",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "estado": "IDEA: leer el artículo completo y comprobar la información"
+    },
+    {
+      "titulo": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "estado": "IDEA: leer el artículo completo y comprobar la información"
+    },
+    {
+      "titulo": "Alpenglow Bathes Himalayas in Gold",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "estado": "IDEA: leer el artículo completo y comprobar la información"
+    },
+    {
+      "titulo": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "estado": "IDEA: leer el artículo completo y comprobar la información"
+    },
+    {
+      "titulo": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "estado": "IDEA: leer el artículo completo y comprobar la información"
+    },
+    {
       "titulo": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
       "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
       "estado": "IDEA: leer el artículo completo y comprobar la información"
@@ -8,31 +33,6 @@
     {
       "titulo": "Artemis III Astronaut Andre Douglas Visits VAB",
       "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "estado": "IDEA: leer el artículo completo y comprobar la información"
-    },
-    {
-      "titulo": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "estado": "IDEA: leer el artículo completo y comprobar la información"
-    },
-    {
-      "titulo": "APOD: 2026 November 27 – The Moon Watchers",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "estado": "IDEA: leer el artículo completo y comprobar la información"
-    },
-    {
-      "titulo": "Shivelyuch Socked In",
-      "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-      "estado": "IDEA: leer el artículo completo y comprobar la información"
-    },
-    {
-      "titulo": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-      "estado": "IDEA: leer el artículo completo y comprobar la información"
-    },
-    {
-      "titulo": "Seeking Refuge on Resolution Island",
-      "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
       "estado": "IDEA: leer el artículo completo y comprobar la información"
     }
   ]
