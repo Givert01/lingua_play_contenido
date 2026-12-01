@@ -313,6 +313,108 @@
           "explicacion": "La fecha 29 November 2026 indica cuándo ocurrió el evento registrado."
         }
       ]
+    },
+    {
+      "id": "mv_a1_libro_ol2827199w",
+      "nivel": "A1",
+      "categoria": "Libros",
+      "titulo": "A Book: Life of Pi",
+      "subtitulo": "Conoce un libro real a través de su ficha",
+      "fuente": "Open Library · Datos bibliográficos",
+      "url": "https://openlibrary.org/works/OL2827199W",
+      "tipo": "Lectura A1 original a partir de metadatos bibliográficos; requiere revisión editorial.",
+      "lectura": [
+        "Open Library has information about a real book.",
+        "The title is \"Life of Pi\".",
+        "A title is the name of a book.",
+        "The author is Yann Martel.",
+        "The word author means a person who writes a book.",
+        "The book was first published in 2000.",
+        "First published means the year a book first appeared.",
+        "The title, author names and year help us identify the book."
+      ],
+      "vocabulario": [
+        {
+          "en": "book",
+          "es": "libro"
+        },
+        {
+          "en": "title",
+          "es": "título"
+        },
+        {
+          "en": "author",
+          "es": "autor"
+        },
+        {
+          "en": "first published",
+          "es": "publicado por primera vez"
+        },
+        {
+          "en": "year",
+          "es": "año"
+        },
+        {
+          "en": "information",
+          "es": "información"
+        },
+        {
+          "en": "identify",
+          "es": "identificar"
+        }
+      ],
+      "preguntas": [
+        {
+          "texto": "Who is named as an author in the text?",
+          "opciones": [
+            "A bus driver",
+            "Yann Martel",
+            "A museum"
+          ],
+          "correcta": 1,
+          "explicacion": "El texto incluye a Yann Martel entre los autores de la ficha."
+        },
+        {
+          "texto": "What does 'first published' mean?",
+          "opciones": [
+            "The year a book first appeared",
+            "The price of a book",
+            "The number of pages in a book"
+          ],
+          "correcta": 0,
+          "explicacion": "First published se refiere a la primera publicación, no al precio ni a las páginas."
+        },
+        {
+          "texto": "Which year is given in the text?",
+          "opciones": [
+            "1999",
+            "2000",
+            "2001"
+          ],
+          "correcta": 1,
+          "explicacion": "La lectura dice que fue publicado por primera vez en 2000."
+        },
+        {
+          "texto": "Which sentence uses the past form of 'be' correctly?",
+          "opciones": [
+            "The book are first published in 2000.",
+            "The book was first published in 2000.",
+            "The book am first published in 2000."
+          ],
+          "correcta": 1,
+          "explicacion": "Was es el pasado de is cuando el sujeto es singular, como the book."
+        },
+        {
+          "texto": "What is the main purpose of this text?",
+          "opciones": [
+            "To describe the whole plot of the book",
+            "To list a restaurant menu",
+            "To give basic facts about a book"
+          ],
+          "correcta": 2,
+          "explicacion": "Se presentan título, autores y año, pero no se explica el argumento del libro."
+        }
+      ]
     }
   ]
 }
