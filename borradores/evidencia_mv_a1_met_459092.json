@@ -1,0 +1,25 @@
+{
+  "fuente": "The Met",
+  "id": "mv_a1_met_459092",
+  "titulo": "Trees and Houses Near the Jas de Bouffan",
+  "artista": "Paul Cézanne",
+  "fecha": "1885–86",
+  "url_consulta": "https://collectionapi.metmuseum.org/public/collection/v1/objects/459092",
+  "version_editorial": "5.9",
+  "revision_pedagogica": [
+    "Revisar que no se invente información ausente en la ficha.",
+    "Comprobar todas las frases A1 y la traducción de vocabulario.",
+    "Verificar las 5 preguntas y que las alternativas sean inequívocas.",
+    "Comprobar que la explicación gramatical corresponde al ejemplo.",
+    "Confirmar licencia, fuente y fecha antes de aprobar."
+  ],
+  "categoria": "Arte",
+  "estado": "REVISION HUMANA OBLIGATORIA; NO ES PUBLICACIÓN",
+  "lista_verificacion": [
+    "Fuente original",
+    "Datos exactos",
+    "A1 natural",
+    "Preguntas con una respuesta inequívoca",
+    "Permisos"
+  ]
+}

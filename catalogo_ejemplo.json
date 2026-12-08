@@ -313,6 +313,108 @@
           "explicacion": "La fecha 29 November 2026 indica cuándo ocurrió el evento registrado."
         }
       ]
+    },
+    {
+      "id": "mv_a1_met_459092",
+      "nivel": "A1",
+      "categoria": "Arte",
+      "titulo": "Art at The Met: Trees and Houses Near the Jas de Bouffan",
+      "subtitulo": "Una obra real de un museo",
+      "fuente": "The Metropolitan Museum of Art · Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/459092",
+      "tipo": "Lectura A1 original a partir de ficha de una obra de dominio público; requiere revisión.",
+      "lectura": [
+        "The Met is a museum in New York City.",
+        "It has a collection of works of art.",
+        "One painting is called \"Trees and Houses Near the Jas de Bouffan\".",
+        "The artist is Paul Cézanne.",
+        "An artist is a person who makes art.",
+        "The museum describes the medium as oil on canvas.",
+        "A collection is a group of objects or works of art.",
+        "The museum website has a record of this painting."
+      ],
+      "vocabulario": [
+        {
+          "en": "museum",
+          "es": "museo"
+        },
+        {
+          "en": "painting",
+          "es": "pintura o cuadro"
+        },
+        {
+          "en": "artist",
+          "es": "artista"
+        },
+        {
+          "en": "collection",
+          "es": "colección"
+        },
+        {
+          "en": "called",
+          "es": "llamado"
+        },
+        {
+          "en": "work of art",
+          "es": "obra de arte"
+        },
+        {
+          "en": "record",
+          "es": "ficha o registro"
+        }
+      ],
+      "preguntas": [
+        {
+          "texto": "What is this text mainly about?",
+          "opciones": [
+            "A painting in a museum",
+            "A flight to a city",
+            "A type of food"
+          ],
+          "correcta": 0,
+          "explicacion": "La lectura presenta una pintura y los datos de su ficha."
+        },
+        {
+          "texto": "Who is the artist?",
+          "opciones": [
+            "A bus driver",
+            "A scientist",
+            "Paul Cézanne"
+          ],
+          "correcta": 2,
+          "explicacion": "El artista registrado es Paul Cézanne."
+        },
+        {
+          "texto": "Which material is recorded for the painting?",
+          "opciones": [
+            "A plastic bottle",
+            "Oil paint on canvas",
+            "A metal chair"
+          ],
+          "correcta": 1,
+          "explicacion": "La ficha del museo indica: oil on canvas."
+        },
+        {
+          "texto": "What does 'collection' mean in this text?",
+          "opciones": [
+            "Only one ticket",
+            "A group of works of art",
+            "A type of paint"
+          ],
+          "correcta": 1,
+          "explicacion": "En el contexto de un museo, collection es un conjunto de obras u objetos."
+        },
+        {
+          "texto": "Which sentence correctly uses 'is'?",
+          "opciones": [
+            "The artist are Paul Cézanne.",
+            "The artist is Paul Cézanne.",
+            "The artist am Paul Cézanne."
+          ],
+          "correcta": 1,
+          "explicacion": "The artist es singular, por eso se utiliza is en presente."
+        }
+      ]
     }
   ]
 }
